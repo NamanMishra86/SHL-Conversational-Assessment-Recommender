@@ -1,0 +1,212 @@
+[
+  {
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/products/opq32r/",
+    "test_type": "P",
+    "description": "A personality questionnaire that measures behavioural preferences and workplace style.",
+    "keywords": ["personality", "behaviour", "work style", "teamwork", "culture"],
+    "focus_areas": ["personality", "teamwork", "stakeholder interaction", "communication"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["general recruitment", "leadership", "people skills"]
+  },
+  {
+    "name": "Motivational Questionnaire",
+    "url": "https://www.shl.com/products/motivational-questionnaire/",
+    "test_type": "P",
+    "description": "Measures what motivates an individual at work, helping match people to roles and culture.",
+    "keywords": ["motivation", "drivers", "culture fit", "values"],
+    "focus_areas": ["motivation", "engagement", "culture fit"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["talent acquisition", "culture assessment", "career pathing"]
+  },
+  {
+    "name": "Situational Judgement Test",
+    "url": "https://www.shl.com/products/situational-judgement-test/",
+    "test_type": "P",
+    "description": "Assesses how candidates respond to realistic work scenarios and decision-making situations.",
+    "keywords": ["situational judgement", "judgement", "decision making", "behaviour"],
+    "focus_areas": ["decision making", "problem solving", "interpersonal judgement"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["customer service", "leadership", "stakeholder management"]
+  },
+  {
+    "name": "Verify Numerical Reasoning",
+    "url": "https://www.shl.com/products/verify-numerical-reasoning/",
+    "test_type": "K",
+    "description": "Evaluates numerical reasoning ability for analysis-heavy roles.",
+    "keywords": ["numerical reasoning", "math", "quantitative", "analytics"],
+    "focus_areas": ["numerical", "quantitative", "analysis", "problem solving"],
+    "seniority": ["entry", "mid"],
+    "recommended_for": ["finance", "engineering", "IT", "operations"]
+  },
+  {
+    "name": "Verify Verbal Reasoning",
+    "url": "https://www.shl.com/products/verify-verbal-reasoning/",
+    "test_type": "K",
+    "description": "Measures comprehension and verbal reasoning for communication-focused roles.",
+    "keywords": ["verbal reasoning", "reading", "comprehension", "communication"],
+    "focus_areas": ["verbal", "communication", "analysis"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["consulting", "marketing", "sales", "stakeholder engagement"]
+  },
+  {
+    "name": "Verify Logical Reasoning",
+    "url": "https://www.shl.com/products/verify-logical-reasoning/",
+    "test_type": "K",
+    "description": "Evaluates abstract reasoning and logical problem solving.",
+    "keywords": ["logical reasoning", "abstract reasoning", "problem solving", "analysis"],
+    "focus_areas": ["logical", "problem solving", "critical thinking"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["technology", "engineering", "operations", "strategy"]
+  },
+  {
+    "name": "General Intelligence Assessment",
+    "url": "https://www.shl.com/products/general-intelligence-assessment/",
+    "test_type": "K",
+    "description": "A broad cognitive ability assessment covering numerical, verbal, and logical reasoning.",
+    "keywords": ["general ability", "cognition", "cognitive", "reasoning"],
+    "focus_areas": ["general ability", "cognitive ability", "problem solving"],
+    "seniority": ["entry", "mid"],
+    "recommended_for": ["graduate hiring", "high potential", "general recruitment"]
+  },
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/products/java-8-new/",
+    "test_type": "K",
+    "description": "A role-specific assessment for Java developers and other technical hires.",
+    "keywords": ["Java", "software", "programming", "technical skills"],
+    "focus_areas": ["technical knowledge", "software development", "programming"],
+    "seniority": ["mid", "senior"],
+    "recommended_for": ["software developer", "engineer", "IT"]
+  },
+  {
+    "name": "PAPI Personality Inventory",
+    "url": "https://www.shl.com/products/papi-personality-inventory/",
+    "test_type": "P",
+    "description": "Examines workplace personality traits and preferences.",
+    "keywords": ["personality", "preferences", "traits", "behaviour"],
+    "focus_areas": ["personality", "behaviour", "motivation"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["team fit", "leadership potential", "role fit"]
+  },
+  {
+    "name": "Emotional Intelligence Questionnaire",
+    "url": "https://www.shl.com/products/emotional-intelligence-questionnaire/",
+    "test_type": "P",
+    "description": "Assesses emotional intelligence and interpersonal effectiveness.",
+    "keywords": ["emotional intelligence", "EQ", "self awareness", "interpersonal"],
+    "focus_areas": ["emotional intelligence", "communication", "leadership"],
+    "seniority": ["mid", "senior"],
+    "recommended_for": ["people managers", "customer facing", "leadership"]
+  },
+  {
+    "name": "Teamwork and Collaboration Assessment",
+    "url": "https://www.shl.com/products/teamwork-collaboration-assessment/",
+    "test_type": "P",
+    "description": "Measures how well candidates work with others in collaborative settings.",
+    "keywords": ["teamwork", "collaboration", "group", "partnership"],
+    "focus_areas": ["teamwork", "collaboration", "communication"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["team roles", "cross functional", "project work"]
+  },
+  {
+    "name": "Leadership Styles Assessment",
+    "url": "https://www.shl.com/products/leadership-styles-assessment/",
+    "test_type": "P",
+    "description": "Provides insight into leadership behaviours and management preferences.",
+    "keywords": ["leadership", "management", "people management", "strategy"],
+    "focus_areas": ["leadership", "decision making", "influence"],
+    "seniority": ["senior"],
+    "recommended_for": ["managers", "leaders", "executives"]
+  },
+  {
+    "name": "Customer Service Assessment",
+    "url": "https://www.shl.com/products/customer-service-assessment/",
+    "test_type": "P",
+    "description": "Assesses customer service mindset and client-facing behaviour.",
+    "keywords": ["customer service", "client facing", "service", "empathy"],
+    "focus_areas": ["customer service", "stakeholder interaction", "communication"],
+    "seniority": ["entry", "mid"],
+    "recommended_for": ["service roles", "support", "sales support"]
+  },
+  {
+    "name": "Decision Making Assessment",
+    "url": "https://www.shl.com/products/decision-making-assessment/",
+    "test_type": "K",
+    "description": "Tests practical judgement and decision-making under realistic conditions.",
+    "keywords": ["decision making", "problem solving", "judgement", "analysis"],
+    "focus_areas": ["decision making", "problem solving", "critical thinking"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["managerial", "operations", "strategy"]
+  },
+  {
+    "name": "Inductive Reasoning Test",
+    "url": "https://www.shl.com/products/inductive-reasoning-test/",
+    "test_type": "K",
+    "description": "Measures pattern recognition and inductive reasoning for complex problem solving.",
+    "keywords": ["inductive reasoning", "pattern recognition", "logic", "analysis"],
+    "focus_areas": ["inductive reasoning", "pattern recognition", "problem solving"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["technology", "research", "analytics", "operations"]
+  },
+  {
+    "name": "Abstract Reasoning Test",
+    "url": "https://www.shl.com/products/abstract-reasoning-test/",
+    "test_type": "K",
+    "description": "Assesses non-verbal abstract reasoning and strategic thinking.",
+    "keywords": ["abstract reasoning", "non-verbal", "strategic thinking", "logic"],
+    "focus_areas": ["abstract reasoning", "strategic thinking", "problem solving"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["engineering", "consulting", "strategy", "innovation"]
+  },
+  {
+    "name": "Work Personality Profile",
+    "url": "https://www.shl.com/products/work-personality-profile/",
+    "test_type": "P",
+    "description": "Explores workplace preferences and interpersonal style in a structured personality format.",
+    "keywords": ["work personality", "preferences", "interpersonal", "behaviour"],
+    "focus_areas": ["personality", "interpersonal style", "team fit"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["recruitment", "team fit", "leadership"]
+  },
+  {
+    "name": "Behavioural Competency Inventory",
+    "url": "https://www.shl.com/products/behavioural-competency-inventory/",
+    "test_type": "P",
+    "description": "Measures behavioural competencies linked to high performance in work contexts.",
+    "keywords": ["behavioural competency", "competency", "performance", "behaviour"],
+    "focus_areas": ["competencies", "performance", "leadership"],
+    "seniority": ["mid", "senior"],
+    "recommended_for": ["management", "high potential", "talent review"]
+  },
+  {
+    "name": "Leadership Potential Indicator",
+    "url": "https://www.shl.com/products/leadership-potential-indicator/",
+    "test_type": "P",
+    "description": "Supports leadership selection by measuring behaviours associated with future leadership potential.",
+    "keywords": ["leadership", "potential", "management", "influence"],
+    "focus_areas": ["leadership", "influence", "development"],
+    "seniority": ["mid", "senior"],
+    "recommended_for": ["leaders", "managers", "executives"]
+  },
+  {
+    "name": "Sales Potential Assessment",
+    "url": "https://www.shl.com/products/sales-potential-assessment/",
+    "test_type": "P",
+    "description": "Assesses traits and motivations relevant to sales performance and customer engagement.",
+    "keywords": ["sales", "commercial", "customer engagement", "motivation"],
+    "focus_areas": ["sales", "customer engagement", "motivation"],
+    "seniority": ["entry", "mid", "senior"],
+    "recommended_for": ["sales", "business development", "account management"]
+  },
+  {
+    "name": "Customer Service Skills Profile",
+    "url": "https://www.shl.com/products/customer-service-skills-profile/",
+    "test_type": "P",
+    "description": "Evaluates customer-service behaviours and service orientation for client-facing roles.",
+    "keywords": ["customer service", "service orientation", "client facing", "empathy"],
+    "focus_areas": ["customer service", "service orientation", "empathy"],
+    "seniority": ["entry", "mid"],
+    "recommended_for": ["service roles", "support", "retail"]
+  }
+]
